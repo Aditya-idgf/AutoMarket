@@ -1,0 +1,17 @@
+{
+  "Toyota Camry": null,
+  "Honda Civic": null,
+  "Ford Mustang": null,
+  "Tesla Model 3": null,
+  "Chevrolet Silverado": null,
+  "BMW 3 Series": null,
+  "Audi Q5": null,
+  "Toyota RAV4": null,
+  "Nissan Altima": null,
+  "Mercedes-Benz C-Class": null,
+  "Volkswagen Golf": null,
+  "Subaru Outback": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/2026_Subaru_Outback_Wilderness%2C_front_left%2C_05-24-2026.jpg/960px-2026_Subaru_Outback_Wilderness%2C_front_left%2C_05-24-2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Jeep Wrangler": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg/960px-2018_Jeep_Wrangler_Sahara_Unlimited_Multijet_2.1_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Porsche 911": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg/960px-Porsche_911_No_1000000%2C_70_Years_Porsche_Sports_Car%2C_Berlin_%281X7A3888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "Hyundai Elantra": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/2023_Hyundai_Elantra_Limited_in_Silver%2C_front_left%2C_04-04-2026.jpg/960px-2023_Hyundai_Elantra_Limited_in_Silver%2C_front_left%2C_04-04-2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+}
